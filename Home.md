@@ -21,6 +21,9 @@ The plan was:
 | v0.1.9          | 3.0.4.RELEASE   |
 | v0.2.2          | 3.0.5.RELEASE   |
 | v0.2.3          | 3.0.6.RELEASE   |
+| v0.2.4          | 3.0.7.RELEASE   |
+| v0.3.0          | 3.1.0.RELEASE   |
+| v0.3.1          | 3.1.1.RELEASE   |
 
 ## Contribution
 
