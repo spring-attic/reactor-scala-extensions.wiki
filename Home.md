@@ -26,3 +26,7 @@ The plan was:
 ## Contribution
 
 Contribution is always welcomed. Just fork this repo, amend, commit changes to your repo and raise pull request. Also every changes should be covered by test.
+
+## Credit
+
+This project is written by IntelliJ IDEA
